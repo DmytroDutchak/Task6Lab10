@@ -4,7 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="57eb87af-6d2b-4923-9e6d-99ab53aa583e" name="Changes" comment="" />
+    <list default="true" id="57eb87af-6d2b-4923-9e6d-99ab53aa583e" name="Changes" comment="Lab10 Task6 Dmytro Dutchak 77421">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -13,29 +15,41 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "DmytroDutchak"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/DmytroDutchak/Task6Lab10.git",
+    "accountId": "73a25a55-9f65-4127-8e38-5e72e9a6e44d"
+  }
+}]]></component>
   <component name="McpProjectServerCommands">
     <commands />
     <urls />
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0" />
-      <entry key="S10" value="1.0" />
-      <entry key="S30" value="1.0" />
-      <entry key="S60" value="1.0" />
-      <entry key="M2" value="1.0" />
-      <entry key="M5" value="1.0" />
-      <entry key="M10" value="1.0" />
-      <entry key="M15" value="1.0" />
-      <entry key="M30" value="1.0" />
-      <entry key="H1" value="1.0" />
-      <entry key="H2" value="1.0" />
-      <entry key="H4" value="1.0" />
-      <entry key="D1" value="1.0" />
-      <entry key="W1" value="1.0" />
+      <entry key="MS100" value="1.0001996898814034" />
+      <entry key="MS500" value="1.208171815814276" />
+      <entry key="S2" value="2.505899898423218" />
+      <entry key="S5" value="4.226453224663386" />
+      <entry key="S10" value="5.576813036933594" />
+      <entry key="S30" value="7.01806990327005" />
+      <entry key="S60" value="7.484744146250027" />
+      <entry key="M2" value="7.783031391049428" />
+      <entry key="M5" value="8.19107251251653" />
+      <entry key="M10" value="8.492635614323428" />
+      <entry key="M15" value="8.632535352891214" />
+      <entry key="M30" value="8.799641659375018" />
+      <entry key="H1" value="8.895237106127134" />
+      <entry key="H2" value="8.94641440457158" />
+      <entry key="H4" value="8.972898563845241" />
+      <entry key="D1" value="8.995439566685274" />
+      <entry key="W1" value="8.999347434827266" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -57,23 +71,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.8066417592221263" />
-      <entry key="MS500" value="0.9579352182226964" />
-      <entry key="S2" value="0.9893137269832234" />
-      <entry key="S5" value="0.9957117085734725" />
-      <entry key="S10" value="0.997853550664361" />
-      <entry key="S30" value="0.9992840043607165" />
-      <entry key="S60" value="0.9996419380761876" />
-      <entry key="M2" value="0.9998209530091814" />
-      <entry key="M5" value="0.9999283773563662" />
-      <entry key="M10" value="0.9999641880369348" />
-      <entry key="M15" value="0.9999761252154545" />
-      <entry key="M30" value="0.9999880625364758" />
-      <entry key="H1" value="0.9999940312504249" />
-      <entry key="H2" value="0.9999970156207592" />
-      <entry key="H4" value="0.9999985078092662" />
-      <entry key="D1" value="0.9999997513013897" />
-      <entry key="W1" value="0.9999999644716233" />
+      <entry key="MS100" value="0.9397103624003788" />
+      <entry key="MS500" value="1.1931864169866733" />
+      <entry key="S2" value="2.4974536779602357" />
+      <entry key="S5" value="4.220218506119677" />
+      <entry key="S10" value="5.572526623682666" />
+      <entry key="S30" value="7.016215531227467" />
+      <entry key="S60" value="7.483746707706601" />
+      <entry key="M2" value="7.782505444509668" />
+      <entry key="M5" value="8.190839463809448" />
+      <entry key="M10" value="8.49250940624021" />
+      <entry key="M15" value="8.632448123795664" />
+      <entry key="M30" value="8.799596175291851" />
+      <entry key="H1" value="8.895213824904229" />
+      <entry key="H2" value="8.946402619088804" />
+      <entry key="H4" value="8.972892633550988" />
+      <entry key="D1" value="8.995438572970222" />
+      <entry key="W1" value="8.999347292735825" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo"><![CDATA[{
@@ -128,5 +142,9 @@
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Lab10 Task6 Dmytro Dutchak 77421" />
+    <option name="LAST_COMMIT_MESSAGE" value="Lab10 Task6 Dmytro Dutchak 77421" />
   </component>
 </project>
